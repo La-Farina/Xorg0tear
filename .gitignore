@@ -1,0 +1,11 @@
+*.o
+*.a
+*.so
+*.log
+*.sym
+x0tctl
+x0t-probe
+x0t-universal
+build/
+.cache/
+__pycache__/
